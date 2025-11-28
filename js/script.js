@@ -43,16 +43,22 @@ document.addEventListener("DOMContentLoaded", function () {
     const darkToggle = document.getElementById("darkToggle");
 
     // Đọc trạng thái lưu trong localStorage (nếu có)
+
+if (darkToggle) {
+
+    // Load saved mode
     if (localStorage.getItem("dark-mode") === "on") {
         document.body.classList.add("dark-mode");
         darkToggle.setAttribute("aria-pressed", "true");
         darkToggle.textContent = "Light mode";
     }
 
+    // Toggle dark mode
     darkToggle.addEventListener("click", () => {
         const isDark = document.body.classList.toggle("dark-mode");
         darkToggle.setAttribute("aria-pressed", isDark ? "true" : "false");
         darkToggle.textContent = isDark ? "Light mode" : "Dark mode";
         localStorage.setItem("dark-mode", isDark ? "on" : "off");
     });
+}
 });

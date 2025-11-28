@@ -172,6 +172,18 @@ footer {
     display: none;
 }
 
+.skip-link {
+    position: absolute;
+    top: -40px;
+    left: 10px;
+    background: #000;
+    color: #fff;
+    padding: 8px;
+    z-index: 200;
+}
+.skip-link:focus { top: 10px; }
+
+
 /* ===== TABLET ≥ 772px ===== */
 @media screen and (min-width: 772px) {
 
